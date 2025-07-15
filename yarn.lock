@@ -432,7 +432,7 @@ __metadata:
   resolution: "app@workspace:."
   dependencies:
     esbuild: "npm:^0.25.6"
-    govuk-frontend: "npm:5.8.0"
+    govuk-frontend: "npm:5.11.0"
     sass: "npm:^1.89.2"
   languageName: unknown
   linkType: soft
@@ -742,10 +742,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"govuk-frontend@npm:5.8.0":
-  version: 5.8.0
-  resolution: "govuk-frontend@npm:5.8.0"
-  checksum: 10c0/b70ea33c47ce893fac0759c49c0350a960b51241add3a5a8e81c88aea299600cb18439711ee28f93474d1a99002ac2994b486f7b75ebd0f187ebc878f363b340
+"govuk-frontend@npm:5.11.0":
+  version: 5.11.0
+  resolution: "govuk-frontend@npm:5.11.0"
+  checksum: 10c0/47a33fea8b251463a6d8dab35732b8885c9ab354ce3e39e9a56bf86228ccfdc38638cf2aac74261463bb2f42bea7e709ebae686103c67a861fc532dd53639e42
   languageName: node
   linkType: hard
 
